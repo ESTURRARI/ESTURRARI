@@ -6,6 +6,7 @@
 
 <p align="center">
   <a href="https://esturrari.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfólio-1e1b4b?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio"></a>
+  <a href="https://www.linkedin.com/in/gabriella-esturrari/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:esturrarigabi@gmail.com"><img src="https://img.shields.io/badge/E--mail-ec4899?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
 </p>
 
