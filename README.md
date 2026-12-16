@@ -2,8 +2,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=28&pause=1200&color=EC4899&center=true&vCenter=true&width=600&lines=Oi%2C+eu+sou+a+Gabriella+%F0%9F%91%8B;Desenvolvimento+de+Sistemas;UI%2FUX+%E2%80%A2+Testes+%E2%80%A2+Product+Owner" alt="Oi, eu sou a Gabriella">
 
-**Técnica em Desenvolvimento de Sistemas · Graduanda em Sistemas de Informação**<br>
-📍 Campinas, SP · 🌎 aberta a oportunidades 100% remotas
+**Técnica em Desenvolvimento de Sistemas · Graduanda em Sistemas de Informação**
 
 <a href="https://esturrari.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfólio-1e1b4b?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio"></a>
 <a href="https://www.linkedin.com/in/gabriella-esturrari/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
