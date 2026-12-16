@@ -44,17 +44,6 @@ idiomas: [Português (nativo), Inglês (B2)]
 
 </div>
 
-## 📊 Estatísticas
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ESTURRARI&show_icons=true&hide_border=true&title_color=ec4899&icon_color=ec4899&text_color=334155&bg_color=ffffff&locale=pt-br" alt="Estatísticas do GitHub">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ESTURRARI&layout=compact&hide_border=true&title_color=ec4899&text_color=334155&bg_color=ffffff&locale=pt-br" alt="Linguagens mais usadas">
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=ESTURRARI&hide_border=true&ring=ec4899&fire=ec4899&currStreakLabel=ec4899&locale=pt_BR" alt="Sequência de contribuições">
-</div>
-
 ---
 
 <div align="center">
