@@ -14,20 +14,12 @@
 
 ## 🙋‍♀️ Sobre mim
 
-Sou técnica em Desenvolvimento de Sistemas pelo **SENAI** e estudo **Sistemas de Informação** na Wyden. Na **Robert Bosch**, trabalhei com soluções digitais, APIs e automação em Python.
+Sou desenvolvedora e gosto de transformar ideias em coisas que funcionam e são fáceis de usar. Curto passar por todas as etapas de um projeto: pensar na interface, programar, testar e ver tudo rodando.
 
-Gosto de participar do projeto inteiro: desenhar a tela no Figma, programar o front e o back, testar e ajudar a organizar o time.
-
-```yaml
-nome: Gabriella Esturrari Baldoni
-formacao:
-  - Técnico em Desenvolvimento de Sistemas (SENAI)  # concluído
-  - Sistemas de Informação (Wyden)                   # cursando
-experiencia: Aprendiz Técnica em Desenvolvimento de Sistemas @ Robert Bosch
-interesses: [Full-stack, UI/UX, QA/Testes, Product Owner]
-cursos: [Gestão de Projetos (Fundação Bradesco)]
-idiomas: [Português (nativo), Inglês (B2)]
-```
+- 🎓 Técnica em Desenvolvimento de Sistemas e estudante de Sistemas de Informação
+- 💻 Trabalho com front-end, back-end e testes
+- 🎨 Me interesso por UI/UX e gestão de produto
+- 🌱 Sempre aprendendo alguma coisa nova
 
 ## 🛠️ Tecnologias
 
