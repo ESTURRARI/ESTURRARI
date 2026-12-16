@@ -45,17 +45,6 @@ idiomas: [Português (nativo), Inglês (B2)]
 
 </div>
 
-## 📂 Projetos em destaque
-
-| Projeto | O que é | Tecnologias |
-|---|---|---|
-| 🌐 [Portfólio](https://github.com/ESTURRARI/portfolio) | Meu site pessoal, publicado automaticamente | React · Vite · Tailwind |
-| ✅ [API de Tarefas](https://github.com/ESTURRARI/api-tarefas) | API REST com filtros, resumo e testes | FastAPI · PostgreSQL · Docker |
-| 📅 [Agenda Fácil](https://github.com/ESTURRARI/agenda-facil) | Agendamento sem conflito de horários | React · Django · Docker |
-| 🧪 [Testes do Portfólio](https://github.com/ESTURRARI/testes-portfolio) | Testes end-to-end que rodam todo dia | Selenium · Pytest · GitHub Actions |
-
-> Os projetos que fiz na Bosch são internos, então conto sobre eles como estudos de caso no [portfólio](https://esturrari.github.io/portfolio/#cases).
-
 ## 📊 Estatísticas
 
 <div align="center">
