@@ -44,6 +44,12 @@ idiomas: [Português (nativo), Inglês (B2)]
 
 </div>
 
+## 💻 Linguagens mais usadas
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ESTURRARI&layout=compact&hide_border=true&title_color=ec4899&text_color=334155&bg_color=ffffff&locale=pt-br" alt="Linguagens mais usadas">
+</div>
+
 ---
 
 <div align="center">
