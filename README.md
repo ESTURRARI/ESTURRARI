@@ -50,6 +50,4 @@ idiomas: [Português (nativo), Inglês (B2)]
 
 **Vamos conversar?** 📫 [esturrarigabi@gmail.com](mailto:esturrarigabi@gmail.com)
 
-<img src="https://komarev.com/ghpvc/?username=ESTURRARI&color=ec4899&style=flat&label=visitas+no+perfil" alt="Visitas no perfil">
-
 </div>
