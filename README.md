@@ -12,13 +12,12 @@
 
 ---
 
-## 🙋‍♀️ Sobre mim
+## Sobre mim
 
 Sou desenvolvedora e gosto de transformar ideias em coisas que funcionam e são fáceis de usar. Curto passar por todas as etapas de um projeto: pensar na interface, programar, testar e ver tudo rodando.
 
 - 🎓 Técnica em Desenvolvimento de Sistemas e estudante de Sistemas de Informação
 - 💻 Trabalho com front-end, back-end e testes
-- 🎨 Me interesso por UI/UX e gestão de produto
 - 🌱 Sempre aprendendo alguma coisa nova
 
 ## 🛠️ Tecnologias
