@@ -26,17 +26,9 @@ formacao:
   - Sistemas de Informação (Wyden)                   # cursando
 experiencia: Aprendiz Técnica em Desenvolvimento de Sistemas @ Robert Bosch
 interesses: [Full-stack, UI/UX, QA/Testes, Product Owner]
+cursos: [Gestão de Projetos (Fundação Bradesco)]
 idiomas: [Português (nativo), Inglês (B2)]
 ```
-
-## 🏆 Destaques
-
-| | |
-|---|---|
-| 🥉 **3º lugar em hackathon** | Salus, sistema de agendamento de exames periódicos, feito em duas semanas |
-| 🥽 **TCC em realidade aumentada** | Vision, treinamento de montagem com Unity e Meta Quest |
-| 🎨 **Redesign com foco em usabilidade** | Logitter, nova interface para um sistema de documentos |
-| 📚 **Gestão de Projetos** | Curso complementar pela Fundação Bradesco |
 
 ## 🛠️ Tecnologias
 
