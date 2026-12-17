@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120">
+<path d="M0 40 Q 150 10 300 40 T 600 40 T 900 40 T 1200 40 T 1500 40 T 1800 40 V120 H0Z" fill="#2c4a85" fill-opacity=".6"><animateTransform attributeName="transform" type="translate" values="0 0;-600 0" dur="12s" repeatCount="indefinite"/></path>
+<path d="M0 60 Q 150 35 300 60 T 600 60 T 900 60 T 1200 60 T 1500 60 T 1800 60 V120 H0Z" fill="#1c2f55"><animateTransform attributeName="transform" type="translate" values="-600 0;0 0" dur="9s" repeatCount="indefinite"/></path>
+<text x="600" y="100" text-anchor="middle" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#A9D6E5">Obrigada pela visita!</text>
+</svg>
