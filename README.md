@@ -49,14 +49,6 @@ Meu lado favorito é o design, de dar nome, logo e cores a um produto até desen
 | 📅 | [**agenda-facil**](https://github.com/ESTURRARI/agenda-facil) | Sistema de agendamento full-stack com React e Django |
 | 🧪 | [**testes-portfolio**](https://github.com/ESTURRARI/testes-portfolio) | Testes automatizados de interface com Selenium e Pytest |
 
-## 🐋 Minhas contribuições
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/ESTURRARI/ESTURRARI/output/whale-contributions.svg" width="100%" alt="Baleia nadando sobre o gráfico de contribuições">
-</div>
-
-<br>
-
 <div align="center">
 <img src="./assets/footer.svg" width="100%" alt="">
 </div>
