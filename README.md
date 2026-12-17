@@ -19,7 +19,6 @@ Sou técnica em Desenvolvimento de Sistemas pelo SENAI e fui aprendiz técnica n
 Meu lado favorito é o design, de dar nome, logo e cores a um produto até desenhar as telas no Figma. Mas também gosto de programar, criar testes e organizar o time pra o projeto sair do papel.
 
 - 🥉 3º lugar em hackathon com o **Salus**
-- 🥽 TCC em realidade aumentada no Meta Quest com o **Vision**
 - 🎨 Identidade visual de **Vision**, **Salus** e **Logitter**
 - 🌎 Inglês B2
 
@@ -50,14 +49,10 @@ Meu lado favorito é o design, de dar nome, logo e cores a um produto até desen
 | 📅 | [**agenda-facil**](https://github.com/ESTURRARI/agenda-facil) | Sistema de agendamento full-stack com React e Django |
 | 🧪 | [**testes-portfolio**](https://github.com/ESTURRARI/testes-portfolio) | Testes automatizados de interface com Selenium e Pytest |
 
-## 👾 Minhas contribuições
+## 🐋 Minhas contribuições
 
 <div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ESTURRARI/ESTURRARI/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ESTURRARI/ESTURRARI/output/pacman-contribution-graph.svg">
-  <img alt="Pac-Man comendo o gráfico de contribuições" src="https://raw.githubusercontent.com/ESTURRARI/ESTURRARI/output/pacman-contribution-graph.svg">
-</picture>
+  <img src="https://raw.githubusercontent.com/ESTURRARI/ESTURRARI/output/whale-contributions.svg" width="100%" alt="Baleia nadando sobre o gráfico de contribuições">
 </div>
 
 <br>

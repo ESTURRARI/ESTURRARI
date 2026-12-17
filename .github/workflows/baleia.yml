@@ -1,4 +1,4 @@
-name: Gerar Pac-Man das contribuições
+name: Gerar a baleia das contribuições
 
 on:
   schedule:
@@ -13,12 +13,16 @@ jobs:
     permissions:
       contents: write
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 10
     steps:
-      - name: Gerar o SVG do Pac-Man
-        uses: abozanona/pacman-contribution-graph@main
-        with:
-          github_user_name: ${{ github.repository_owner }}
+      - uses: actions/checkout@v4
+
+      - name: Gerar o SVG da baleia
+        run: python3 scripts/whale.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USER: ${{ github.repository_owner }}
+          OUT_DIR: dist
 
       - name: Publicar na branch output
         uses: crazy-max/ghaction-github-pages@v3.1.0
